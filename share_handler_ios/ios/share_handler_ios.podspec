@@ -16,7 +16,6 @@ Pod::Spec.new do |s|
   s.source_files = 'Classes/**/*'
   s.public_header_files = 'Classes/**/*.h'
   s.dependency 'Flutter'
-  s.dependency 'share_handler_ios_models'
   s.subspec 'share_handler_ios_models' do |ss|
     ss.source_files = './Models/Classes/**/*'
     ss.public_header_files = './Models/Classes/**/*.h'
